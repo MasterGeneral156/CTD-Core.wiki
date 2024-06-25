@@ -3,10 +3,10 @@ Include the CurseForge Maven in the `repostiories` of  your `build.gradle`
 ```
 repositories {
   maven {
-    url "https://cursemaven.com"
-      content {
-        includeGroup "curse.maven"
-      }
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
     }
 }
 ```
