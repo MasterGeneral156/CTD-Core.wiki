@@ -1,4 +1,4 @@
-## Using as Dependency  
+## Forge 1.16+  
 Include the CurseForge Maven in the `repostiories` of  your `build.gradle`
 ```
 repositories {
