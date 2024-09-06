@@ -1,21 +1,16 @@
 ## Forge 1.16+  
-Include the CurseForge Maven in the `repostiories` of  your `build.gradle`
+Include the Chivalry Engine Maven repo in your repositories block in `build.gradle`
 ```
 repositories {
-  maven {
-        url "https://cursemaven.com"
-        content {
-            includeGroup "curse.maven"
-        }
-    }
+   maven {
+      name = "MasterGeneral156"
+      url = "https://chivalryengine.com/maven/"
+   }
 }
 ```
-In dependencies on `build.gradle` (after Minecraft Forge) add:
+Add the following to your dependencies block in `build.gradle`, updating `forge-1.21.1-2.7.1` to your desired dep version.
 ```
-implementation fg.deobf('curse.maven:ctd-core-' + project.property('ctd_core_ver'))
+dependencies {
+   implementation fg.deobf('com.themastergeneral:ctd-core-forge-1.21.1-2.7.1')
+}
 ```
-Add the following to your `gradle.properties` replacing `3848196` with the File ID from CurseForge of the CTD Core version you wish to use. (See below image for example)
-```
-ctd_core_ver=258186:3848196
-```
-![how to ctd core](https://chivalryisdeadgame.com/assets/img/etc/how-to-ctd-core.png)
