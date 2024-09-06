@@ -8,7 +8,7 @@ repositories {
    }
 }
 ```
-Add the following to your dependencies block in `build.gradle`, updating `forge-1.21.1-2.7.1` to your desired dep version.
+Add the following to your dependencies block in `build.gradle`, updating `forge-1.21.1-2.7.1` to your desired CTD Core version. Note: A general rule of thumb is, whatever follows `ctd-core-` is the version number.
 ```
 dependencies {
    implementation fg.deobf('com.themastergeneral:ctd-core:forge-1.21.1-2.7.1')
