@@ -1,11 +1,1 @@
-# 1.21
-Neoforged `5447006`  
-Forge `5442605`  
-# 1.20.4
-Neoforged `5166900`  
-Forge `5211755`  
-# 1.20.2
-Forge `4827534` 
-# 1.20.1
-Neoforged `5166874`  
-Forge `5166874` 
+You can view active CTD Core versions [here](https://chivalryengine.com/maven/com/themastergeneral/ctd-core/) at the [Chivalry Engine maven](https://chivalryengine.com/maven/)...
