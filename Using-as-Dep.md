@@ -4,7 +4,7 @@ Include the Chivalry Engine Maven repo in your repositories block in `build.grad
 repositories {
    maven {
       name = "MasterGeneral156"
-      url = "https://chivalryengine.com/maven/"
+      url = "http://206.130.120.126/mcmodsrepo/"
    }
 }
 ```
