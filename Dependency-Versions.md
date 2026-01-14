@@ -1,1 +1,1 @@
-You can view active versions of CTD Core [here](http://206.130.120.126/mcmodsrepo/com/themastergeneral/ctdcore/).
+You can view active versions of CTD Core [here](https://694272r.chickenkiller.com/mcmodsrepo/com/themastergeneral/ctdcore/).
