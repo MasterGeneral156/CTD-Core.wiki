@@ -4,13 +4,13 @@ Include the Chivalry Engine Maven repo in your repositories block in `build.grad
 repositories {
    maven {
       name = "MasterGeneral156"
-      url = "http://206.130.120.126/mcmodsrepo/"
+      url = "https://694272r.chickenkiller.com/mcmodsrepo/"
    }
 }
 ```
-Add the following to your dependencies block in `build.gradle`, updating `forge-1.21.1-2.7.1` to your desired CTD Core version. Note: A general rule of thumb is, whatever follows `ctd-core-` is the version number.
+Add the following to your dependencies block in `build.gradle`, updating `forge-1.21.11-2.9.3` to your desired CTD Core version. Note: A general rule of thumb is, whatever follows `ctd-core-` is the version number.
 ```
 dependencies {
-   implementation fg.deobf('com.themastergeneral:ctd-core:forge-1.21.1-2.7.1')
+   implementation fg.deobf('com.themastergeneral:ctd-core:forge-1.21.1-2.9.3')
 }
 ```
