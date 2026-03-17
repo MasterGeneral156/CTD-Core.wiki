@@ -1,16 +1,17 @@
-## Forge 1.16+  
-Include the Chivalry Engine Maven repo in your repositories block in `build.gradle`
+Include MasterGeneral156's Maven Repo in the `repostiories` of  your `build.gradle`
 ```
 repositories {
-   maven {
-      name = "MasterGeneral156"
-      url = "https://694272r.chickenkiller.com/mcmodsrepo/"
-   }
+    maven {
+        name = "MasterGeneral156 - Public"
+        url = "https://694272r.chickenkiller.com/mcmodsrepo/"
+    }
 }
 ```
-Add the following to your dependencies block in `build.gradle`, updating `forge-1.21.11-2.9.3` to your desired CTD Core version. Note: A general rule of thumb is, whatever follows `ctd-core-` is the version number.
+In your `dependencies` block, add the following line (substituting `neo` for either `neo` or `forge` modloaders)
 ```
-dependencies {
-   implementation fg.deobf('com.themastergeneral:ctd-core:forge-1.21.1-2.9.3')
-}
+implementation("com.themastergeneral.ctdcore:ctd-core-neo:${project.property('ctd_core_ver')}")
+```
+Add the following to your `gradle.properties` replacing `1.21.1-2.7.1b` with a valid build on the maven.
+```
+ctd_core_ver=1.21.1-2.7.1b
 ```
