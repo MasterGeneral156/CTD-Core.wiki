@@ -15,3 +15,5 @@ Add the following to your `gradle.properties` replacing `1.21.1-2.7.1b` with a v
 ```
 ctd_core_ver=1.21.1-2.7.1b
 ```
+
+_You can view available Maven builds [here](https://694272r.chickenkiller.com/mcmodsrepo/com/themastergeneral/ctdcore/)._
